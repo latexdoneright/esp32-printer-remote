@@ -1,0 +1,7 @@
+# 本地测试产物（双面打印测试 docx 等，不属于交付）
+test-print/
+
+# Arduino 构建产物
+build/
+*.bin
+*.elf
