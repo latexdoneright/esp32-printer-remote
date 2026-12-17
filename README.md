@@ -6,6 +6,12 @@
 
 **让旧打印机变身网络打印机 + 让手机/电脑变身无线键盘 —— 一个ESP32-S3全搞定**
 
+> **来源说明**：本项目基于 [maomao717/esp32-printer-remote](https://github.com/maomao717/esp32-printer-remote) 改造。
+> 原项目提供了 ESP32-S3 双模式（打印转发 + BLE 键盘）的固件雏形；本仓库在其基础上重做了 v6.0 固件、
+> 增加自研 PCB（原理图 / PCB / BOM 见 [`hardware/`](hardware/)）、把 USB Host 打印调通
+> （HP LaserJet P1108，RAW 9100 → bulk OUT，64 字节分块）并补充了调试总结（[`docs/final-report.md`](docs/final-report.md)）。
+> 上游原仓库保留为 git remote `upstream`。
+
 
 ## 📌 简介
 
