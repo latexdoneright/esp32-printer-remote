@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#4a6fa5"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text x="480" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2d3d">ESP32-S3 网络打印盒 · 系统框图（v0.1）</text>
+
+  <!-- battery -->
+  <rect x="30" y="70" width="150" height="70" rx="10" fill="#fff4e6" stroke="#e67e22" stroke-width="2"/>
+  <text x="105" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#b35c00">12V 锂电池</text>
+  <text x="105" y="118" text-anchor="middle" font-size="12" fill="#7a4a10">3S LiPo + BMS</text>
+
+  <!-- protection -->
+  <rect x="220" y="70" width="140" height="70" rx="10" fill="#eef3fb" stroke="#4a6fa5" stroke-width="2"/>
+  <text x="290" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#2c4a73">保险丝 + 防反接</text>
+  <text x="290" y="118" text-anchor="middle" font-size="11" fill="#4a6fa5">2A / P-MOS + TVS</text>
+
+  <!-- buck 5V -->
+  <rect x="400" y="70" width="150" height="70" rx="10" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+  <text x="475" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1e7a45">Buck 12V→5V / 3A</text>
+  <text x="475" y="118" text-anchor="middle" font-size="11" fill="#2e8b57">MP2315 / TPS5430</text>
+
+  <!-- buck 3V3 -->
+  <rect x="590" y="70" width="150" height="70" rx="10" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+  <text x="665" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#1e7a45">5V→3.3V / 1A</text>
+  <text x="665" y="118" text-anchor="middle" font-size="11" fill="#2e8b57">MP2145 / AMS1117</text>
+
+  <!-- arrows power -->
+  <line x1="180" y1="105" x2="216" y2="105" stroke="#4a6fa5" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="360" y1="105" x2="396" y2="105" stroke="#4a6fa5" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="550" y1="105" x2="586" y2="105" stroke="#4a6fa5" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ESP32 -->
+  <rect x="380" y="210" width="230" height="90" rx="12" fill="#e8f1ff" stroke="#2c5aa0" stroke-width="2.5"/>
+  <text x="495" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#1d3f73">ESP32-S3-WROOM-1</text>
+  <text x="495" y="261" text-anchor="middle" font-size="11" fill="#2c5aa0">WiFi 2.4G + BLE 5</text>
+  <text x="495" y="280" text-anchor="middle" font-size="11" fill="#2c5aa0">USB-OTG Host（GPIO19/20）</text>
+
+  <line x1="665" y1="140" x2="665" y2="185" stroke="#27ae60" stroke-width="2"/>
+  <line x1="665" y1="185" x2="500" y2="185" stroke="#27ae60" stroke-width="2"/>
+  <line x1="500" y1="185" x2="500" y2="206" stroke="#27ae60" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="600" y="178" text-anchor="middle" font-size="11" fill="#2e8b57">3V3</text>
+
+  <!-- VBUS to USB-A -->
+  <rect x="700" y="215" width="220" height="80" rx="10" fill="#fdecea" stroke="#c0392b" stroke-width="2"/>
+  <text x="810" y="241" text-anchor="middle" font-size="13" font-weight="700" fill="#8e2b20">USB-A 母座（Host）</text>
+  <text x="810" y="260" text-anchor="middle" font-size="11" fill="#c0392b">VBUS 5V ← 限流 500mA</text>
+  <text x="810" y="278" text-anchor="middle" font-size="11" fill="#c0392b">D-/D+ + USBLC6-2SC6</text>
+
+  <line x1="475" y1="85" x2="475" y2="60" stroke="#27ae60" stroke-width="2"/>
+  <line x1="475" y1="60" x2="770" y2="60" stroke="#27ae60" stroke-width="2"/>
+  <line x1="770" y1="60" x2="770" y2="211" stroke="#27ae60" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="640" y="52" text-anchor="middle" font-size="11" fill="#2e8b57">5V → VBUS（独立供电，这才是 S3 板子缺的那一路）</text>
+
+  <!-- data lines -->
+  <line x1="610" y1="255" x2="696" y2="255" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+  <text x="653" y="245" text-anchor="middle" font-size="11" fill="#c0392b">D-/D+ 90Ω</text>
+
+  <!-- printer -->
+  <rect x="700" y="340" width="220" height="70" rx="10" fill="#f4f4f4" stroke="#555" stroke-width="2"/>
+  <text x="810" y="368" text-anchor="middle" font-size="13" font-weight="700" fill="#333">HP LaserJet P1108</text>
+  <text x="810" y="388" text-anchor="middle" font-size="11" fill="#555">USB-B（主机型 / GDI）</text>
+  <line x1="810" y1="295" x2="810" y2="336" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arrowRed)"/>
+  <text x="860" y="318" text-anchor="middle" font-size="10" fill="#c0392b">A-B 数据线</text>
+
+  <!-- UART / programming -->
+  <rect x="30" y="215" width="280" height="80" rx="10" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+  <text x="170" y="241" text-anchor="middle" font-size="13" font-weight="700" fill="#7a5c00">CH343P + USB-C</text>
+  <text x="170" y="260" text-anchor="middle" font-size="11" fill="#8a6d1a">仅烧录 / 串口日志（UART0）</text>
+  <text x="170" y="278" text-anchor="middle" font-size="11" fill="#8a6d1a">GPIO43 TX / GPIO44 RX + 自动复位</text>
+
+  <line x1="310" y1="235" x2="376" y2="235" stroke="#c9a227" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="310" y1="275" x2="376" y2="275" stroke="#c9a227" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- wifi link -->
+  <path d="M380,270 C300,320 240,320 200,300" fill="none" stroke="#2c5aa0" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="250" y="345" text-anchor="middle" font-size="12" fill="#2c5aa0">WiFi 局域网：TCP 9100 打印数据</text>
+  <text x="250" y="363" text-anchor="middle" font-size="12" fill="#2c5aa0">HTTP 80 网页后台 / mDNS</text>
+
+  <!-- PC -->
+  <rect x="30" y="390" width="200" height="70" rx="10" fill="#eef3fb" stroke="#4a6fa5" stroke-width="2"/>
+  <text x="130" y="418" text-anchor="middle" font-size="13" font-weight="700" fill="#2c4a73">电脑 / 手机</text>
+  <text x="130" y="438" text-anchor="middle" font-size="11" fill="#4a6fa5">IP:9100 或 esp32printer.local</text>
+  <line x1="130" y1="386" x2="130" y2="300" stroke="#2c5aa0" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+
+  <!-- notes -->
+  <rect x="380" y="420" width="540" height="110" rx="10" fill="#f8f9fa" stroke="#adb5bd"/>
+  <text x="396" y="443" font-size="12" font-weight="700" fill="#333">关键设计点</text>
+  <text x="396" y="463" font-size="11" fill="#444">① 必须用 ESP32-S3/S2/P4：只有它们有 USB OTG 控制器，C6 只有 USB Serial/JTAG，做不了 Host。</text>
+  <text x="396" y="481" font-size="11" fill="#444">② OTG 已占用 GPIO19/20，因此烧录/日志必须走独立 UART（CH343/CP2102）。</text>
+  <text x="396" y="499" font-size="11" fill="#444">③ 打印机 VBUS 由板上 5V 独立供给（500mA 限流），这就是之前 S3 开发板缺的那一路。</text>
+  <text x="396" y="517" font-size="11" fill="#444">④ D+/D- 走 90Ω 差分、等长、ESD 器件靠近连接器；USB-A 母座不需要 CC 电阻。</text>
+</svg>

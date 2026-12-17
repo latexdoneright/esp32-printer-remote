@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="980" viewBox="0 0 1340 980" font-family="Microsoft YaHei, Segoe UI, sans-serif">
+<rect width="1340" height="980" fill="#ffffff"/>
+<text x="70" y="26" font-size="18" font-weight="700" fill="#141414">PrintBridge-S3 丝印预览（TOP，100 × 70 mm）</text>
+<rect x="70.0" y="70.0" width="1200.0" height="840.0" fill="none" stroke="#282828" stroke-width="2"/>
+<line x1="70.0" y1="70.0" x2="70.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="64.0" y="58.0" font-size="10" fill="#969696">0</text>
+<line x1="190.0" y1="70.0" x2="190.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="184.0" y="58.0" font-size="10" fill="#969696">10</text>
+<line x1="310.0" y1="70.0" x2="310.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="304.0" y="58.0" font-size="10" fill="#969696">20</text>
+<line x1="430.0" y1="70.0" x2="430.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="424.0" y="58.0" font-size="10" fill="#969696">30</text>
+<line x1="550.0" y1="70.0" x2="550.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="544.0" y="58.0" font-size="10" fill="#969696">40</text>
+<line x1="670.0" y1="70.0" x2="670.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="664.0" y="58.0" font-size="10" fill="#969696">50</text>
+<line x1="790.0" y1="70.0" x2="790.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="784.0" y="58.0" font-size="10" fill="#969696">60</text>
+<line x1="910.0" y1="70.0" x2="910.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="904.0" y="58.0" font-size="10" fill="#969696">70</text>
+<line x1="1030.0" y1="70.0" x2="1030.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="1024.0" y="58.0" font-size="10" fill="#969696">80</text>
+<line x1="1150.0" y1="70.0" x2="1150.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="1144.0" y="58.0" font-size="10" fill="#969696">90</text>
+<line x1="1270.0" y1="70.0" x2="1270.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="1264.0" y="58.0" font-size="10" fill="#969696">100</text>
+<line x1="70.0" y1="910.0" x2="1270.0" y2="910.0" stroke="#e8e8e8"/>
+<text x="50.0" y="914.0" font-size="10" fill="#969696">0</text>
+<line x1="70.0" y1="790.0" x2="1270.0" y2="790.0" stroke="#e8e8e8"/>
+<text x="50.0" y="794.0" font-size="10" fill="#969696">10</text>
+<line x1="70.0" y1="670.0" x2="1270.0" y2="670.0" stroke="#e8e8e8"/>
+<text x="50.0" y="674.0" font-size="10" fill="#969696">20</text>
+<line x1="70.0" y1="550.0" x2="1270.0" y2="550.0" stroke="#e8e8e8"/>
+<text x="50.0" y="554.0" font-size="10" fill="#969696">30</text>
+<line x1="70.0" y1="430.0" x2="1270.0" y2="430.0" stroke="#e8e8e8"/>
+<text x="50.0" y="434.0" font-size="10" fill="#969696">40</text>
+<line x1="70.0" y1="310.0" x2="1270.0" y2="310.0" stroke="#e8e8e8"/>
+<text x="50.0" y="314.0" font-size="10" fill="#969696">50</text>
+<line x1="70.0" y1="190.0" x2="1270.0" y2="190.0" stroke="#e8e8e8"/>
+<text x="50.0" y="194.0" font-size="10" fill="#969696">60</text>
+<line x1="70.0" y1="70.0" x2="1270.0" y2="70.0" stroke="#e8e8e8"/>
+<text x="50.0" y="74.0" font-size="10" fill="#969696">70</text>
+<circle cx="118.0" cy="862.0" r="19.2" fill="none" stroke="#787878" stroke-width="2"/>
+<circle cx="1222.0" cy="862.0" r="19.2" fill="none" stroke="#787878" stroke-width="2"/>
+<circle cx="118.0" cy="118.0" r="19.2" fill="none" stroke="#787878" stroke-width="2"/>
+<circle cx="1222.0" cy="118.0" r="19.2" fill="none" stroke="#787878" stroke-width="2"/>
+<rect x="142.0" y="244.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="274.0" y="208.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="352.0" y="202.0" width="60.0" height="48.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="365.2" y="131.2" width="33.6" height="21.6" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="438.4" y="114.4" width="55.2" height="43.2" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="544.0" y="220.0" width="36.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="492.4" y="164.8" width="19.2" height="38.4" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="492.4" y="272.8" width="19.2" height="38.4" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="514.0" y="235.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="598.0" y="193.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="646.0" y="220.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="720.4" y="164.8" width="19.2" height="38.4" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="720.4" y="272.8" width="19.2" height="38.4" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="774.4" y="164.8" width="19.2" height="38.4" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="774.4" y="272.8" width="19.2" height="38.4" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="824.8" y="172.0" width="14.4" height="24.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="824.8" y="280.0" width="14.4" height="24.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="604.0" y="301.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="646.0" y="301.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="442.0" y="343.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="472.0" y="328.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="526.0" y="334.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="568.0" y="334.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="835.0" y="145.0" width="78.0" height="42.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="914.8" y="114.4" width="38.4" height="19.2" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="928.0" y="205.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="976.0" y="121.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="976.0" y="205.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="994.0" y="142.0" width="120.0" height="48.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="994.0" y="253.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="946.0" y="307.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="994.0" y="307.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="934.0" y="360.4" width="36.0" height="19.2" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="982.0" y="360.4" width="36.0" height="19.2" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="898.0" y="367.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="850.0" y="367.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1108.0" y="112.0" width="36.0" height="48.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1018.0" y="86.5" width="24.0" height="15.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1018.0" y="220.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1054.0" y="202.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1096.0" y="202.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1072.0" y="420.4" width="36.0" height="19.2" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1084.0" y="373.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1084.0" y="481.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1168.0" y="412.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1084.0" y="310.0" width="36.0" height="48.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="250.0" y="559.6" width="828.0" height="304.8" fill="none" stroke="#bebebe" stroke-width="2"/>
+<rect x="370.0" y="524.8" width="24.0" height="14.4" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="400.0" y="514.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="460.0" y="529.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="250.0" y="470.5" width="24.0" height="15.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="298.0" y="470.5" width="24.0" height="15.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="118.0" y="412.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="172.0" y="412.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="238.0" y="412.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="298.0" y="412.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="376.0" y="427.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="436.0" y="427.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="496.0" y="427.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="118.0" y="460.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="172.0" y="460.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="526.0" y="496.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="586.0" y="496.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="646.0" y="496.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="706.0" y="496.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="766.0" y="496.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="526.0" y="448.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="586.0" y="448.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="646.0" y="448.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="706.0" y="448.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="766.0" y="448.0" width="48.0" height="36.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<rect x="1096.0" y="637.0" width="12.0" height="6.0" fill="none" stroke="#bebebe" stroke-width="1"/>
+<text x="149.2" y="865.1" font-size="9" fill="#191919" text-anchor="middle">M3</text>
+<text x="1190.8" y="865.1" font-size="9" fill="#191919" text-anchor="middle">M3</text>
+<text x="149.2" y="121.2" font-size="9" fill="#191919" text-anchor="middle">M3</text>
+<text x="1190.8" y="121.2" font-size="9" fill="#191919" text-anchor="middle">M3</text>
+<text x="166.0" y="168.8" font-size="15" fill="#191919" text-anchor="middle">J1 12V IN</text>
+<text x="298.0" y="203.4" font-size="11" fill="#191919" text-anchor="middle">F1 2A</text>
+<text x="382.0" y="186.6" font-size="11" fill="#191919" text-anchor="middle">Q1</text>
+<text x="382.0" y="121.2" font-size="9" fill="#191919" text-anchor="middle">DZ1</text>
+<text x="466.0" y="108.0" font-size="9" fill="#191919" text-anchor="middle">D1</text>
+<text x="562.0" y="199.0" font-size="12" fill="#191919" text-anchor="middle">U2 MP2315GJ</text>
+<text x="482.8" y="187.2" font-size="9" fill="#191919" text-anchor="middle">C1</text>
+<text x="482.8" y="295.1" font-size="9" fill="#191919" text-anchor="middle">C2</text>
+<text x="670.0" y="187.0" font-size="12" fill="#191919" text-anchor="middle">L1 10uH</text>
+<text x="749.2" y="187.2" font-size="9" fill="#191919" text-anchor="middle">C3</text>
+<text x="749.2" y="295.1" font-size="9" fill="#191919" text-anchor="middle">C4</text>
+<text x="874.0" y="134.6" font-size="13" fill="#191919" text-anchor="middle">U3 3V3</text>
+<text x="950.8" y="127.2" font-size="9" fill="#191919" text-anchor="middle">C5</text>
+<text x="950.8" y="211.2" font-size="9" fill="#191919" text-anchor="middle">C6</text>
+<text x="1054.0" y="129.7" font-size="13" fill="#191919" text-anchor="middle">U4 CH340C</text>
+<text x="952.0" y="349.1" font-size="9" fill="#191919" text-anchor="middle">Q2</text>
+<text x="1000.0" y="349.1" font-size="9" fill="#191919" text-anchor="middle">Q3</text>
+<text x="1126.0" y="210.1" font-size="13" fill="#191919" text-anchor="middle">J3 烧录</text>
+<text x="1030.0" y="71.4" font-size="11" fill="#191919" text-anchor="middle">JP2</text>
+<text x="1090.0" y="409.1" font-size="9" fill="#191919" text-anchor="middle">D2</text>
+<text x="1075.6" y="357.6" font-size="9" fill="#191919" text-anchor="middle">R_DM</text>
+<text x="1192.0" y="334.5" font-size="15" fill="#191919" text-anchor="middle">J2 打印机口</text>
+<text x="664.0" y="579.2" font-size="15" fill="#191919" text-anchor="middle">U1 ESP32-S3</text>
+<text x="208.0" y="481.9" font-size="11" fill="#191919" text-anchor="middle">JP1 空</text>
+<text x="247.6" y="481.9" font-size="11" fill="#191919" text-anchor="middle">JP3 贴0R</text>
+<text x="142.0" y="384.1" font-size="13" fill="#191919" text-anchor="middle">SW1 BOOT</text>
+<text x="196.0" y="384.1" font-size="13" fill="#191919" text-anchor="middle">SW2 RST</text>
+<text x="382.0" y="411.6" font-size="9" fill="#191919" text-anchor="middle">R_BAT1</text>
+<text x="442.0" y="411.6" font-size="9" fill="#191919" text-anchor="middle">R_BAT2</text>
+<text x="142.0" y="457.1" font-size="9" fill="#191919" text-anchor="middle">LED1</text>
+<text x="196.0" y="457.1" font-size="9" fill="#191919" text-anchor="middle">LED2</text>
+<text x="550.0" y="489.4" font-size="12" fill="#191919" text-anchor="middle">12V</text>
+<text x="610.0" y="489.4" font-size="12" fill="#191919" text-anchor="middle">5V</text>
+<text x="670.0" y="489.4" font-size="12" fill="#191919" text-anchor="middle">3V3</text>
+<text x="730.0" y="489.4" font-size="12" fill="#191919" text-anchor="middle">GND</text>
+<text x="790.0" y="489.4" font-size="12" fill="#191919" text-anchor="middle">3V3</text>
+<text x="334.0" y="92.5" font-size="13" fill="#191919" text-anchor="middle">12V 电池输入 中心+</text>
+<text x="1078.0" y="254.6" font-size="13" fill="#191919" text-anchor="middle">USB-C 烧录/日志</text>
+<text x="634.0" y="332.2" font-size="12" fill="#191919" text-anchor="middle">JP3 贴 / JP1 空·二选一</text>
+<text x="238.0" y="835.0" font-size="12" fill="#191919" text-anchor="middle">BOOT</text>
+<text x="322.0" y="835.0" font-size="12" fill="#191919" text-anchor="middle">RST</text>
+<text x="790.0" y="863.8" font-size="12" fill="#191919" text-anchor="middle">天线净空区 禁铺铜/走线</text>
+<text x="382.0" y="506.2" font-size="12" fill="#191919" text-anchor="middle">电池 12V 1500mAh</text>
+<text x="694.0" y="122.5" font-size="13" fill="#191919" text-anchor="middle">板号 PB-S3 v1.0</text>
+<text x="958.0" y="367.9" font-size="11" fill="#191919" text-anchor="middle">打印数据 TCP 9100</text>
+<text x="766.0" y="673.9" font-size="11" fill="#191919" text-anchor="middle">天线朝下</text>
+</svg>

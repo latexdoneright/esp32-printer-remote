@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="750" viewBox="0 0 1020 750" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif">
+<rect width="1020" height="750" fill="#ffffff"/>
+<text x="60" y="26" font-size="16" font-weight="700" fill="#1e2d3c">PrintBridge-S3 布局平面图（100 × 70 mm，原点左下，Y 向上）</text>
+<rect x="60.0" y="60.0" width="900.0" height="630.0" fill="#fafdfa" stroke="#2e7d32" stroke-width="3"/>
+<line x1="60.0" y1="60.0" x2="60.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="54.0" y="46.0" font-size="9" fill="#7a867a">0</text>
+<line x1="150.0" y1="60.0" x2="150.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="144.0" y="46.0" font-size="9" fill="#7a867a">10</text>
+<line x1="240.0" y1="60.0" x2="240.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="234.0" y="46.0" font-size="9" fill="#7a867a">20</text>
+<line x1="330.0" y1="60.0" x2="330.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="324.0" y="46.0" font-size="9" fill="#7a867a">30</text>
+<line x1="420.0" y1="60.0" x2="420.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="414.0" y="46.0" font-size="9" fill="#7a867a">40</text>
+<line x1="510.0" y1="60.0" x2="510.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="504.0" y="46.0" font-size="9" fill="#7a867a">50</text>
+<line x1="600.0" y1="60.0" x2="600.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="594.0" y="46.0" font-size="9" fill="#7a867a">60</text>
+<line x1="690.0" y1="60.0" x2="690.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="684.0" y="46.0" font-size="9" fill="#7a867a">70</text>
+<line x1="780.0" y1="60.0" x2="780.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="774.0" y="46.0" font-size="9" fill="#7a867a">80</text>
+<line x1="870.0" y1="60.0" x2="870.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="864.0" y="46.0" font-size="9" fill="#7a867a">90</text>
+<line x1="960.0" y1="60.0" x2="960.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="954.0" y="46.0" font-size="9" fill="#7a867a">100</text>
+<line x1="60.0" y1="690.0" x2="960.0" y2="690.0" stroke="#e4ebe4"/>
+<text x="38.0" y="693.0" font-size="9" fill="#7a867a">0</text>
+<line x1="60.0" y1="600.0" x2="960.0" y2="600.0" stroke="#e4ebe4"/>
+<text x="38.0" y="603.0" font-size="9" fill="#7a867a">10</text>
+<line x1="60.0" y1="510.0" x2="960.0" y2="510.0" stroke="#e4ebe4"/>
+<text x="38.0" y="513.0" font-size="9" fill="#7a867a">20</text>
+<line x1="60.0" y1="420.0" x2="960.0" y2="420.0" stroke="#e4ebe4"/>
+<text x="38.0" y="423.0" font-size="9" fill="#7a867a">30</text>
+<line x1="60.0" y1="330.0" x2="960.0" y2="330.0" stroke="#e4ebe4"/>
+<text x="38.0" y="333.0" font-size="9" fill="#7a867a">40</text>
+<line x1="60.0" y1="240.0" x2="960.0" y2="240.0" stroke="#e4ebe4"/>
+<text x="38.0" y="243.0" font-size="9" fill="#7a867a">50</text>
+<line x1="60.0" y1="150.0" x2="960.0" y2="150.0" stroke="#e4ebe4"/>
+<text x="38.0" y="153.0" font-size="9" fill="#7a867a">60</text>
+<line x1="60.0" y1="60.0" x2="960.0" y2="60.0" stroke="#e4ebe4"/>
+<text x="38.0" y="63.0" font-size="9" fill="#7a867a">70</text>
+<rect x="60.0" y="427.2" width="135.0" height="228.60000000000008" fill="#fdeceb" stroke="#c0504a" stroke-dasharray="6 4"/>
+<text x="68.0" y="443.2" font-size="11" font-weight="700" fill="#a03b36">ANTENNA KEEPOUT 15mm（不铺铜/不走线/不放电池）</text>
+<circle cx="96.0" cy="654.0" r="14.4" fill="#ebebeb" stroke="#787878" stroke-width="2"/>
+<text x="96.0" y="658.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">MH1</text>
+<circle cx="924.0" cy="654.0" r="14.4" fill="#ebebeb" stroke="#787878" stroke-width="2"/>
+<text x="924.0" y="658.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">MH2</text>
+<circle cx="96.0" cy="96.0" r="14.4" fill="#ebebeb" stroke="#787878" stroke-width="2"/>
+<text x="96.0" y="100.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">MH3</text>
+<circle cx="924.0" cy="96.0" r="14.4" fill="#ebebeb" stroke="#787878" stroke-width="2"/>
+<text x="924.0" y="100.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">MH4</text>
+<rect x="91.5" y="154.5" width="81.0" height="99.0" fill="#fff4e6" stroke="#e67e22" stroke-width="2"/>
+<text x="132.0" y="208.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">J1</text>
+<rect x="216.6" y="169.8" width="28.8" height="14.4" fill="#fff4e6" stroke="#e67e22" stroke-width="2"/>
+<text x="231.0" y="181.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">F1</text>
+<rect x="271.5" y="159.0" width="45.0" height="36.0" fill="#fff4e6" stroke="#e67e22" stroke-width="2"/>
+<text x="294.0" y="181.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">Q1</text>
+<rect x="281.4" y="105.9" width="25.2" height="16.2" fill="#fff4e6" stroke="#e67e22" stroke-width="2"/>
+<text x="294.0" y="118.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">DZ1</text>
+<rect x="336.3" y="93.3" width="41.4" height="32.4" fill="#fff4e6" stroke="#e67e22" stroke-width="2"/>
+<text x="357.0" y="113.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">D1</text>
+<rect x="415.5" y="172.5" width="27.0" height="27.0" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="429.0" y="190.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">U2</text>
+<rect x="376.8" y="131.1" width="14.4" height="28.8" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="384.0" y="149.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C1</text>
+<rect x="376.8" y="212.1" width="14.4" height="28.8" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="384.0" y="230.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C2</text>
+<rect x="390.3" y="182.4" width="14.4" height="7.2" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="397.5" y="190.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C_VIN</text>
+<rect x="453.3" y="150.9" width="14.4" height="7.2" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="460.5" y="158.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C_BST</text>
+<rect x="480.3" y="161.7" width="59.4" height="48.6" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="510.0" y="190.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">L1</text>
+<rect x="547.8" y="131.1" width="14.4" height="28.8" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="555.0" y="149.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C3</text>
+<rect x="547.8" y="212.1" width="14.4" height="28.8" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="555.0" y="230.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C4</text>
+<rect x="588.3" y="131.1" width="14.4" height="28.8" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="595.5" y="149.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C11</text>
+<rect x="588.3" y="212.1" width="14.4" height="28.8" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="595.5" y="230.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C12</text>
+<rect x="625.9" y="136.5" width="11.2" height="18.0" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="631.5" y="149.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C9</text>
+<rect x="625.9" y="217.5" width="11.2" height="18.0" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="631.5" y="230.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C10</text>
+<rect x="460.5" y="233.2" width="9.0" height="4.5" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="465.0" y="239.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_FB1</text>
+<rect x="492.0" y="233.2" width="9.0" height="4.5" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="496.5" y="239.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_FB2</text>
+<rect x="339.0" y="264.8" width="9.0" height="4.5" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="343.5" y="271.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_EN</text>
+<rect x="375.0" y="264.8" width="9.0" height="4.5" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="379.5" y="271.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C_EN</text>
+<rect x="415.5" y="269.2" width="9.0" height="4.5" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="420.0" y="275.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_FF</text>
+<rect x="447.0" y="269.2" width="9.0" height="4.5" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+<text x="451.5" y="275.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C_FF</text>
+<rect x="642.8" y="120.8" width="40.5" height="22.5" fill="#f5f5f5" stroke="#787878" stroke-width="2"/>
+<text x="663.0" y="136.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">U3</text>
+<rect x="693.6" y="93.3" width="28.8" height="14.4" fill="#f5f5f5" stroke="#787878" stroke-width="2"/>
+<text x="708.0" y="104.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C5</text>
+<rect x="700.8" y="159.9" width="14.4" height="7.2" fill="#f5f5f5" stroke="#787878" stroke-width="2"/>
+<text x="708.0" y="167.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C6</text>
+<rect x="736.8" y="96.9" width="14.4" height="7.2" fill="#f5f5f5" stroke="#787878" stroke-width="2"/>
+<text x="744.0" y="104.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C8</text>
+<rect x="736.8" y="159.9" width="14.4" height="7.2" fill="#f5f5f5" stroke="#787878" stroke-width="2"/>
+<text x="744.0" y="167.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C13</text>
+<rect x="753.0" y="114.4" width="90.0" height="35.1" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="798.0" y="136.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">U4</text>
+<rect x="750.3" y="195.9" width="14.4" height="7.2" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="757.5" y="203.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C14</text>
+<rect x="717.0" y="237.8" width="9.0" height="4.5" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="721.5" y="244.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R2</text>
+<rect x="753.0" y="237.8" width="9.0" height="4.5" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="757.5" y="244.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R3</text>
+<rect x="708.0" y="279.1" width="27.0" height="11.7" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="721.5" y="289.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">Q2</text>
+<rect x="744.0" y="279.1" width="27.0" height="11.7" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="757.5" y="289.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">Q3</text>
+<rect x="681.0" y="282.8" width="9.0" height="4.5" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="685.5" y="289.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R4</text>
+<rect x="645.0" y="282.8" width="9.0" height="4.5" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="649.5" y="289.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R5</text>
+<rect x="818.2" y="69.0" width="67.5" height="81.0" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="852.0" y="113.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">J3</text>
+<rect x="771.0" y="72.4" width="18.0" height="11.2" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="780.0" y="82.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">JP2</text>
+<rect x="769.6" y="174.3" width="38.7" height="23.4" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="789.0" y="190.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">D3</text>
+<rect x="811.5" y="170.2" width="9.0" height="4.5" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="816.0" y="176.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_CC1</text>
+<rect x="843.0" y="170.2" width="9.0" height="4.5" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+<text x="847.5" y="176.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_CC2</text>
+<rect x="811.5" y="322.8" width="27.0" height="14.4" fill="#f5f5f5" stroke="#787878" stroke-width="2"/>
+<text x="825.0" y="334.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">D2</text>
+<rect x="820.5" y="287.2" width="9.0" height="4.5" fill="#f5f5f5" stroke="#787878" stroke-width="2"/>
+<text x="825.0" y="293.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_DM</text>
+<rect x="820.5" y="368.2" width="9.0" height="4.5" fill="#f5f5f5" stroke="#787878" stroke-width="2"/>
+<text x="825.0" y="374.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_DM1</text>
+<rect x="843.9" y="298.5" width="115.2" height="63.0" fill="#f5f5f5" stroke="#787878" stroke-width="2"/>
+<text x="901.5" y="334.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">J2</text>
+<rect x="826.8" y="243.6" width="14.4" height="28.8" fill="#f5f5f5" stroke="#787878" stroke-width="2"/>
+<text x="834.0" y="262.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C7</text>
+<rect x="195.0" y="427.2" width="621.0" height="228.6" fill="#e8f1ff" stroke="#2c5aa0" stroke-width="2"/>
+<text x="505.5" y="545.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">U1</text>
+<rect x="285.0" y="400.9" width="18.0" height="11.2" fill="#e8f1ff" stroke="#2c5aa0" stroke-width="2"/>
+<text x="294.0" y="410.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C_M1</text>
+<rect x="318.3" y="402.9" width="14.4" height="7.2" fill="#e8f1ff" stroke="#2c5aa0" stroke-width="2"/>
+<text x="325.5" y="410.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C_M2</text>
+<rect x="349.8" y="402.9" width="14.4" height="7.2" fill="#e8f1ff" stroke="#2c5aa0" stroke-width="2"/>
+<text x="357.0" y="410.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C_M3</text>
+<rect x="195.0" y="360.4" width="18.0" height="11.2" fill="#e8f1ff" stroke="#2c5aa0" stroke-width="2"/>
+<text x="204.0" y="370.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">JP1</text>
+<rect x="231.0" y="360.4" width="18.0" height="11.2" fill="#e8f1ff" stroke="#2c5aa0" stroke-width="2"/>
+<text x="240.0" y="370.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">JP3</text>
+<rect x="96.4" y="316.5" width="35.1" height="27.0" fill="#f5f5f5" stroke="#969696" stroke-width="2"/>
+<text x="114.0" y="334.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">SW1</text>
+<rect x="136.9" y="316.5" width="35.1" height="27.0" fill="#f5f5f5" stroke="#969696" stroke-width="2"/>
+<text x="154.5" y="334.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">SW2</text>
+<rect x="199.5" y="327.8" width="9.0" height="4.5" fill="#f5f5f5" stroke="#969696" stroke-width="2"/>
+<text x="204.0" y="334.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_LED1</text>
+<rect x="244.5" y="327.8" width="9.0" height="4.5" fill="#f5f5f5" stroke="#969696" stroke-width="2"/>
+<text x="249.0" y="334.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_LED2</text>
+<rect x="289.5" y="327.8" width="9.0" height="4.5" fill="#f5f5f5" stroke="#969696" stroke-width="2"/>
+<text x="294.0" y="334.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_BAT1</text>
+<rect x="334.5" y="327.8" width="9.0" height="4.5" fill="#f5f5f5" stroke="#969696" stroke-width="2"/>
+<text x="339.0" y="334.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R_BAT2</text>
+<rect x="376.8" y="326.4" width="14.4" height="7.2" fill="#f5f5f5" stroke="#969696" stroke-width="2"/>
+<text x="384.0" y="334.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">C15</text>
+<rect x="105.0" y="360.4" width="18.0" height="11.2" fill="#f5f5f5" stroke="#969696" stroke-width="2"/>
+<text x="114.0" y="370.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">LED1</text>
+<rect x="145.5" y="360.4" width="18.0" height="11.2" fill="#f5f5f5" stroke="#969696" stroke-width="2"/>
+<text x="154.5" y="370.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">LED2</text>
+<rect x="402.9" y="384.0" width="34.2" height="18.0" fill="#f8f9fa" stroke="#aab4be" stroke-width="2"/>
+<text x="420.0" y="397.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">TP1</text>
+<rect x="447.9" y="384.0" width="34.2" height="18.0" fill="#f8f9fa" stroke="#aab4be" stroke-width="2"/>
+<text x="465.0" y="397.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">TP2</text>
+<rect x="492.9" y="384.0" width="34.2" height="18.0" fill="#f8f9fa" stroke="#aab4be" stroke-width="2"/>
+<text x="510.0" y="397.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">TP3</text>
+<rect x="537.9" y="384.0" width="34.2" height="18.0" fill="#f8f9fa" stroke="#aab4be" stroke-width="2"/>
+<text x="555.0" y="397.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">TP4</text>
+<rect x="582.9" y="384.0" width="34.2" height="18.0" fill="#f8f9fa" stroke="#aab4be" stroke-width="2"/>
+<text x="600.0" y="397.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">TP5</text>
+<rect x="417.8" y="354.8" width="4.5" height="4.5" fill="#f8f9fa" stroke="#aab4be" stroke-width="2"/>
+<text x="420.0" y="361.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">TP6</text>
+<rect x="462.8" y="354.8" width="4.5" height="4.5" fill="#f8f9fa" stroke="#aab4be" stroke-width="2"/>
+<text x="465.0" y="361.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">TP7</text>
+<rect x="507.8" y="354.8" width="4.5" height="4.5" fill="#f8f9fa" stroke="#aab4be" stroke-width="2"/>
+<text x="510.0" y="361.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">TP8</text>
+<rect x="552.8" y="354.8" width="4.5" height="4.5" fill="#f8f9fa" stroke="#aab4be" stroke-width="2"/>
+<text x="555.0" y="361.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">TP9</text>
+<rect x="597.8" y="354.8" width="4.5" height="4.5" fill="#f8f9fa" stroke="#aab4be" stroke-width="2"/>
+<text x="600.0" y="361.0" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">TP10</text>
+<rect x="829.5" y="485.2" width="9.0" height="4.5" fill="#e8f1ff" stroke="#2c5aa0" stroke-width="2"/>
+<text x="834.0" y="491.5" font-size="11" font-weight="700" fill="#1e2833" text-anchor="middle">R6</text>
+<polyline points="186.0,204.0 222.0,186.0 276.0,186.0 375.0,186.0" fill="none" stroke="#e67e22" stroke-width="3"/>
+<text x="276.0" y="150.0" font-size="10" fill="#c86e14">12V 干线</text>
+<polyline points="834.0,420.0 780.0,420.0 744.0,393.0 697.2,393.0" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="780.0" y="456.0" font-size="10" fill="#a03328">D+/D- 90Ω</text>
+</svg>

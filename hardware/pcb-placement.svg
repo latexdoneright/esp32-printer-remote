@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+      <path d="M0,0 L9,3.5 L0,7 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="720" fill="#ffffff"/>
+  <text x="550" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1f2d3d">PrintBridge-S3 载板 · 布局草案 v0.3（板框 100 × 70 mm）</text>
+
+  <!-- board outline -->
+  <rect x="60" y="70" width="980" height="560" rx="14" fill="#f7fbf7" stroke="#2e7d32" stroke-width="3"/>
+  <text x="80" y="96" font-size="12" fill="#2e7d32">板边 100 × 70 mm（1.6mm 厚，四层：TOP / GND / PWR / BOTTOM）</text>
+
+  <!-- battery input -->
+  <rect x="90" y="115" width="150" height="70" rx="8" fill="#fff4e6" stroke="#e67e22" stroke-width="2"/>
+  <text x="165" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#b35c00">J1 DC-005 电源口</text>
+  <text x="165" y="158" text-anchor="middle" font-size="11" fill="#8a5a20">5.5×2.1 母座（J6 可选充电口）</text>
+  <text x="165" y="174" text-anchor="middle" font-size="10" fill="#8a5a20">F1 2A + Q1 防反接</text>
+
+  <!-- buck -->
+  <rect x="270" y="115" width="180" height="90" rx="8" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+  <text x="360" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1e7a45">U2 Buck 5V/3A</text>
+  <text x="360" y="158" text-anchor="middle" font-size="11" fill="#2e8b57">MP2315 + L1 10µH</text>
+  <text x="360" y="175" text-anchor="middle" font-size="11" fill="#2e8b57">CIN 2×10µF / COUT 22µF</text>
+  <text x="360" y="192" text-anchor="middle" font-size="10" fill="#2e8b57">远离开关节点，输入环最小</text>
+
+  <!-- LDO -->
+  <rect x="480" y="115" width="150" height="90" rx="8" fill="#e9f7ef" stroke="#27ae60" stroke-width="2"/>
+  <text x="555" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#1e7a45">U3 3.3V/1A</text>
+  <text x="555" y="158" text-anchor="middle" font-size="11" fill="#2e8b57">AMS1117-3.3</text>
+  <text x="555" y="175" text-anchor="middle" font-size="10" fill="#2e8b57">SOT-223，铺铜散热</text>
+
+  <!-- CH340 -->
+  <rect x="660" y="115" width="170" height="90" rx="8" fill="#fff8e1" stroke="#c9a227" stroke-width="2"/>
+  <text x="745" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#7a5c00">U4 CH340C</text>
+  <text x="745" y="158" text-anchor="middle" font-size="11" fill="#8a6d1a">USB-UART（烧录/日志）</text>
+  <text x="745" y="175" text-anchor="middle" font-size="10" fill="#8a6d1a">+ Q2/Q3 自动复位</text>
+
+  <!-- USB-C -->
+  <rect x="860" y="115" width="150" height="90" rx="8" fill="#eef3fb" stroke="#4a6fa5" stroke-width="2"/>
+  <text x="935" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#2c4a73">J3 USB-C</text>
+  <text x="935" y="158" text-anchor="middle" font-size="11" fill="#4a6fa5">仅数据（16P）</text>
+  <text x="935" y="175" text-anchor="middle" font-size="10" fill="#4a6fa5">VBUS 经 D3 SS14</text>
+
+  <!-- S3 socket -->
+  <rect x="230" y="290" width="420" height="180" rx="10" fill="#e8f1ff" stroke="#2c5aa0" stroke-width="3"/>
+  <text x="440" y="318" text-anchor="middle" font-size="16" font-weight="700" fill="#1d3f73">U1 ESP32-S3-WROOM-1-N16R8（贴片）</text>
+  <text x="440" y="342" text-anchor="middle" font-size="11" fill="#2c5aa0">3V3 / GND / EN / GPIO0 / GPIO19 / GPIO20</text>
+  <text x="440" y="360" text-anchor="middle" font-size="11" fill="#2c5aa0">GPIO19=D-  GPIO20=D+  GPIO43=U0TXD  GPIO44=U0RXD</text>
+  <text x="440" y="378" text-anchor="middle" font-size="11" fill="#2c5aa0">GPIO1=电池采样  GPIO2=状态灯</text>
+  <text x="440" y="404" text-anchor="middle" font-size="11" font-weight="700" fill="#c0392b">天线端朝板边，留 15mm 净空（不铺铜、不走线）</text>
+  <text x="440" y="424" text-anchor="middle" font-size="10" fill="#2c5aa0">底部 EP 大面积铺铜 + 过孔散热</text>
+  <text x="440" y="444" text-anchor="middle" font-size="10" fill="#2c5aa0">SW1=BOOT(GPIO0)  SW2=RST(EN)  CH340C→USB-C 烧录</text>
+
+  <!-- antenna keepout -->
+  <rect x="660" y="290" width="60" height="180" rx="6" fill="#fdecea" stroke="#c0392b" stroke-dasharray="6 4"/>
+  <text x="690" y="345" text-anchor="middle" font-size="10" fill="#c0392b" transform="rotate(90 690 380)">天线净空 15mm</text>
+
+  <!-- USB A -->
+  <rect x="740" y="290" width="150" height="110" rx="8" fill="#fdecea" stroke="#c0392b" stroke-width="2.5"/>
+  <text x="815" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#8e2b20">J2 USB-A 母座</text>
+  <text x="815" y="338" text-anchor="middle" font-size="11" fill="#c0392b">VBUS 5V（F2 0.5A）</text>
+  <text x="815" y="356" text-anchor="middle" font-size="11" fill="#c0392b">100µF + 0.1µF</text>
+  <text x="815" y="374" text-anchor="middle" font-size="11" fill="#c0392b">D2 USBLC6-2SC6</text>
+  <text x="815" y="392" text-anchor="middle" font-size="10" fill="#c0392b">靠近板边，母座开口朝外</text>
+
+  <!-- printer -->
+  <rect x="740" y="470" width="150" height="70" rx="8" fill="#f4f4f4" stroke="#555" stroke-width="2"/>
+  <text x="815" y="498" text-anchor="middle" font-size="13" font-weight="700" fill="#333">HP LaserJet P1108</text>
+  <text x="815" y="516" text-anchor="middle" font-size="11" fill="#555">USB-B 方口</text>
+  <text x="815" y="532" text-anchor="middle" font-size="10" fill="#555">外接 A-B 打印线</text>
+
+  <!-- battery pack -->
+  <rect x="90" y="470" width="170" height="70" rx="8" fill="#fff4e6" stroke="#e67e22" stroke-width="2"/>
+  <text x="175" y="496" text-anchor="middle" font-size="13" font-weight="700" fill="#b35c00">12V 1500mAh 锂电组</text>
+  <text x="175" y="515" text-anchor="middle" font-size="11" fill="#8a5a20">自带保护板 55×69×18mm 140g</text>
+  <text x="175" y="531" text-anchor="middle" font-size="10" fill="#8a5a20">主板 12V 干线 ≥1mm</text>
+
+  <!-- test points -->
+  <rect x="300" y="500" width="220" height="60" rx="8" fill="#f8f9fa" stroke="#adb5bd"/>
+  <text x="410" y="522" text-anchor="middle" font-size="12" font-weight="700" fill="#333">TP1..TP4</text>
+  <text x="410" y="540" text-anchor="middle" font-size="11" fill="#444">12V / 5V / 3V3 / GND 测试点</text>
+
+  <!-- LEDs -->
+  <rect x="550" y="500" width="150" height="60" rx="8" fill="#f8f9fa" stroke="#adb5bd"/>
+  <text x="625" y="522" text-anchor="middle" font-size="12" font-weight="700" fill="#333">LED1 PWR / LED2 STAT</text>
+  <text x="625" y="540" text-anchor="middle" font-size="11" fill="#444">LED2 接 GPIO2</text>
+
+  <!-- power flow arrows -->
+  <line x1="240" y1="150" x2="266" y2="150" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="450" y1="150" x2="476" y2="150" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="450" y1="185" x2="800" y2="185" stroke="#27ae60" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="800" y1="185" x2="800" y2="286" stroke="#27ae60" stroke-width="2" marker-end="url(#a)"/>
+  <text x="620" y="178" text-anchor="middle" font-size="11" fill="#2e8b57">5V → USB VBUS</text>
+  <line x1="660" y1="150" x2="700" y2="150" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="830" y1="150" x2="856" y2="150" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- data flow -->
+  <line x1="650" y1="345" x2="736" y2="345" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+  <text x="693" y="337" text-anchor="middle" font-size="10" fill="#c0392b">D+/D-</text>
+  <line x1="815" y1="404" x2="815" y2="466" stroke="#c0392b" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- notes -->
+  <text x="90" y="590" font-size="11" fill="#444">① 立创EDA 里先摆 J1/J2/J3 与 S3 插座（板边/板中）定板框，再围绕它们放电源与芯片。</text>
+  <text x="90" y="610" font-size="11" fill="#444">② USB D+/D- 90Ω 差分：J2 → D2 → 22Ω → 插座，总长 &lt;50mm，不打过孔。</text>
+  <text x="90" y="630" font-size="11" fill="#444">③ VBUS 走线 ≥0.8mm；Buck 输入环（VIN-CIN-GND）面积最小化；12V 干线 ≥1mm。</text>
+</svg>
